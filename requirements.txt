@@ -1,0 +1,19 @@
+# Window (WebKit) for the app
+pywebview>=6.0
+
+# Used by the cinetic skill's audio and image scripts
+numpy
+scipy
+soundfile
+pyloudnorm
+opencv-python
+librosa
+fonttools
+brotli
+uharfbuzz
+pillow
+
+# Intel Macs: the newest llvmlite (pulled in by librosa via numba) ships no x86_64 macOS wheel,
+# so pin the last versions that do. Apple Silicon takes the latest.
+numba==0.62.1; platform_machine == "x86_64"
+llvmlite==0.45.1; platform_machine == "x86_64"

@@ -1,0 +1,6 @@
+#!/bin/zsh
+# Launcher for the Cinetic window (WebKit via pywebview, from the cinetic venv).
+export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
+DIR="${0:A:h}"
+mkdir -p "$HOME/Movies/Cinetic"
+exec "$HOME/.venvs/cinetic/bin/python" "$DIR/../Resources/cinetic_app.py" >>"$HOME/Movies/Cinetic/.app.log" 2>&1
