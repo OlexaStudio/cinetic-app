@@ -4,6 +4,8 @@ A native macOS window for making short promo films with **Claude Code** and the 
 
 **Manual:** [Українська](docs/manual.uk.md) · [English](docs/manual.en.md) · [Deutsch](docs/manual.de.md) · [Français](docs/manual.fr.md) · [Italiano](docs/manual.it.md) · [Español](docs/manual.es.md)
 
+![Cinetic: fill in the form, watch the progress, get the film in several languages](docs/demo.gif)
+
 > Cinetic is an independent project. It is not affiliated with or endorsed by Anthropic, Remotion or the author of the cinetic skill. It runs Claude Code; every user signs in with their own Claude account.
 
 ## Features
@@ -16,6 +18,22 @@ A native macOS window for making short promo films with **Claude Code** and the 
 - **Gallery** of finished films with an in-window player and per-language tabs.
 - **Export:** MP3, WAV, a small MP4 for messengers, WebM for websites.
 - **Interface** in 6 languages, light / dark / system theme.
+
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/form-dark.png" width="49%" alt="The form: product, photos and logo, film type, format">
+  <img src="docs/screenshots/progress.png" width="49%" alt="Progress: stages, timer and live log">
+</p>
+<p>
+  <img src="docs/screenshots/done.png" width="49%" alt="A finished film with tabs for each language and export">
+  <img src="docs/screenshots/form-light.png" width="49%" alt="Light theme">
+</p>
+<p>
+  <img src="docs/screenshots/form-uk.png" width="49%" alt="Interface in Ukrainian">
+</p>
+
+The screenshots and the GIF use made-up films and are generated from the real interface by `scripts/demo/shoot.py`.
 
 ## Quick start
 
@@ -61,6 +79,7 @@ app/Cinetic.app/            the macOS app bundle
 scripts/install.sh          installer
 scripts/check.sh            read-only installation check
 scripts/make_icon.py        draws the icon
+scripts/demo/               screenshots and demo GIF from the real interface with made-up data
 tests/                      pytest suite
 docs/manual.*.md            user manual in 6 languages
 CREDITS.md                  everything this project uses, with licences and links
