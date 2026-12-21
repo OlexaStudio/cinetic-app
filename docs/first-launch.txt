@@ -1,0 +1,117 @@
+CINETIC — FIRST LAUNCH
+https://github.com/OlexaStudio/cinetic-app
+
+Українська · English · Deutsch · Français · Italiano · Español — see below.
+
+
+УКРАЇНСЬКА
+Потрібно: macOS 13 або новіша й платний тариф Claude (Pro, Max або вищий)
+чи ключ Console API. На безкоштовному тарифі Claude Cinetic не працює.
+1. Перетягніть Cinetic на теку «Applications» у цьому вікні.
+2. Відкрийте Cinetic з Програм (Launchpad або Spotlight).
+3. macOS скаже, що «не вдалося перевірити» програму: вона безкоштовна й не
+   підписана платним сертифікатом Apple Developer ID. Відкрийте її один раз:
+   • macOS 15 Sequoia і новіші: «Готово» → Системні параметри →
+     Конфіденційність і безпека → розділ «Безпека» → «Все одно відкрити» →
+     пароль або Touch ID → ще раз «Все одно відкрити».
+   • macOS 13–14: клацніть Cinetic у Програмах із Control (або правою
+     кнопкою) → «Відкрити» → «Відкрити».
+4. При першому запуску Cinetic запропонує встановити свої компоненти
+   (Python, Node.js, ffmpeg, Claude Code, скіл cinetic): близько 1,5 ГБ,
+   10–20 хвилин, без пароля адміністратора й без Термінала.
+5. Потім відкриється браузер: увійдіть у свій акаунт Claude.
+
+
+ENGLISH
+You need macOS 13 or later and a paid Claude plan (Pro, Max or higher) or a
+Console API key. Cinetic does not work on the free Claude plan.
+1. Drag Cinetic onto the Applications folder in this window.
+2. Open Cinetic from Applications (Launchpad or Spotlight).
+3. macOS will say it "could not verify" the app: it is free and not signed
+   with a paid Apple Developer ID. Open it once:
+   • macOS 15 Sequoia and later: "Done" → System Settings → Privacy &
+     Security → "Security" section → "Open Anyway" → password or Touch ID →
+     "Open Anyway" again.
+   • macOS 13–14: Control-click (or right-click) Cinetic in Applications →
+     Open → Open.
+4. On the first start Cinetic offers to install its components (Python,
+   Node.js, ffmpeg, Claude Code, the cinetic skill): about 1.5 GB,
+   10–20 minutes, no administrator password and no Terminal.
+5. Then your browser opens: sign in to your Claude account.
+
+
+DEUTSCH
+Nötig: macOS 13 oder neuer und ein bezahlter Claude-Tarif (Pro, Max oder
+höher) oder ein Console-API-Schlüssel. Mit dem kostenlosen Claude-Tarif
+funktioniert Cinetic nicht.
+1. Cinetic in diesem Fenster auf den Ordner „Applications“ ziehen.
+2. Cinetic aus „Programme“ öffnen (Launchpad oder Spotlight).
+3. macOS meldet, dass es das Programm „nicht überprüfen“ konnte: Es ist
+   kostenlos und nicht mit einer bezahlten Apple Developer ID signiert.
+   Einmal öffnen:
+   • macOS 15 Sequoia und neuer: „Fertig“ → Systemeinstellungen →
+     Datenschutz & Sicherheit → Abschnitt „Sicherheit“ → „Dennoch öffnen“ →
+     Passwort oder Touch ID → noch einmal „Dennoch öffnen“.
+   • macOS 13–14: Cinetic in „Programme“ mit ctrl-Taste (oder rechts)
+     anklicken → „Öffnen“ → „Öffnen“.
+4. Beim ersten Start bietet Cinetic an, seine Komponenten zu installieren
+   (Python, Node.js, ffmpeg, Claude Code, Skill cinetic): etwa 1,5 GB,
+   10–20 Minuten, ohne Administratorpasswort und ohne Terminal.
+5. Danach öffnet sich der Browser: Melden Sie sich bei Ihrem Claude-Konto an.
+
+
+FRANÇAIS
+Il faut macOS 13 ou plus récent et une offre Claude payante (Pro, Max ou
+supérieure) ou une clé API Console. Cinetic ne fonctionne pas avec l’offre
+Claude gratuite.
+1. Glissez Cinetic sur le dossier « Applications » dans cette fenêtre.
+2. Ouvrez Cinetic depuis Applications (Launchpad ou Spotlight).
+3. macOS indiquera qu’il « n’a pas pu vérifier » l’app : elle est gratuite et
+   n’est pas signée avec un Apple Developer ID payant. Ouvrez-la une fois :
+   • macOS 15 Sequoia et plus récent : « Terminé » → Réglages Système →
+     Confidentialité et sécurité → section « Sécurité » → « Ouvrir quand
+     même » → mot de passe ou Touch ID → de nouveau « Ouvrir quand même ».
+   • macOS 13–14 : Contrôle-clic (ou clic droit) sur Cinetic dans
+     Applications → Ouvrir → Ouvrir.
+4. Au premier lancement, Cinetic propose d’installer ses composants (Python,
+   Node.js, ffmpeg, Claude Code, skill cinetic) : environ 1,5 Go,
+   10 à 20 minutes, sans mot de passe administrateur ni Terminal.
+5. Ensuite le navigateur s’ouvre : connectez-vous à votre compte Claude.
+
+
+ITALIANO
+Servono macOS 13 o successivo e un piano Claude a pagamento (Pro, Max o
+superiore) o una chiave API Console. Con il piano Claude gratuito Cinetic
+non funziona.
+1. Trascina Cinetic sulla cartella «Applications» in questa finestra.
+2. Apri Cinetic da Applicazioni (Launchpad o Spotlight).
+3. macOS dirà che «non è stato possibile verificare» l’app: è gratuita e non
+   è firmata con un Apple Developer ID a pagamento. Aprila una volta:
+   • macOS 15 Sequoia e successivi: «Fine» → Impostazioni di Sistema →
+     Privacy e sicurezza → sezione «Sicurezza» → «Apri comunque» →
+     password o Touch ID → di nuovo «Apri comunque».
+   • macOS 13–14: Ctrl-clic (o clic destro) su Cinetic in Applicazioni →
+     Apri → Apri.
+4. Al primo avvio Cinetic propone di installare i suoi componenti (Python,
+   Node.js, ffmpeg, Claude Code, skill cinetic): circa 1,5 GB, 10–20 minuti,
+   senza password di amministratore e senza Terminale.
+5. Poi si apre il browser: accedi al tuo account Claude.
+
+
+ESPAÑOL
+Necesitas macOS 13 o posterior y un plan de pago de Claude (Pro, Max o
+superior) o una clave API de Console. Con el plan gratuito de Claude,
+Cinetic no funciona.
+1. Arrastra Cinetic a la carpeta «Applications» de esta ventana.
+2. Abre Cinetic desde Aplicaciones (Launchpad o Spotlight).
+3. macOS dirá que «no ha podido verificar» la app: es gratuita y no está
+   firmada con un Apple Developer ID de pago. Ábrela una vez:
+   • macOS 15 Sequoia y posteriores: «OK» → Ajustes del Sistema →
+     Privacidad y seguridad → sección «Seguridad» → «Abrir igualmente» →
+     contraseña o Touch ID → otra vez «Abrir igualmente».
+   • macOS 13–14: Control-clic (o clic derecho) en Cinetic en Aplicaciones
+     → Abrir → Abrir.
+4. En el primer arranque Cinetic ofrece instalar sus componentes (Python,
+   Node.js, ffmpeg, Claude Code, skill cinetic): unos 1,5 GB, 10–20 minutos,
+   sin contraseña de administrador y sin Terminal.
+5. Después se abre el navegador: inicia sesión en tu cuenta de Claude.

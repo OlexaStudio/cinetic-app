@@ -35,7 +35,19 @@ A native macOS window for making short promo films with **Claude Code** and the 
 
 The screenshots and the GIF use made-up films and are generated from the real interface by `scripts/demo/shoot.py`.
 
-## Quick start
+## Install
+
+1. Download **`Cinetic-<version>.dmg`** from [Releases](https://github.com/OlexaStudio/cinetic-app/releases/latest), open it and drag Cinetic onto **Applications**.
+2. **First launch:** the app is free and not signed with a paid Apple Developer ID, so macOS says it "could not verify" it. Allow it once:
+   - macOS 15 Sequoia and later: click **Done** → **System Settings → Privacy & Security** → scroll to "Security" → **Open Anyway** → confirm with your password or Touch ID → **Open Anyway**;
+   - macOS 13–14: Control-click Cinetic in Applications → **Open** → **Open**.
+
+   If macOS says the app "is damaged", run `/usr/bin/xattr -dr com.apple.quarantine /Applications/Cinetic.app` once in Terminal.
+3. On the first start Cinetic offers to install what it needs (Python and packages, Node.js 22, ffmpeg, Claude Code, the cinetic skill) into your home folder, with no administrator password and no Terminal: about 1.5 GB, 10–20 minutes. Then your browser opens to sign in to Claude.
+
+**A paid Claude plan (Pro, Max or higher) or a Console API key is required:** Claude Code, which makes the films, is not part of the free plan.
+
+## Install from source (Terminal)
 
 ```bash
 git clone https://github.com/OlexaStudio/cinetic-app.git ~/cinetic-app

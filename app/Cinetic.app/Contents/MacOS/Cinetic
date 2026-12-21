@@ -1,6 +1,11 @@
 #!/bin/zsh
 # Launcher for the Cinetic window (WebKit via pywebview, from the cinetic venv).
-export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
+# On the first start (or when something is missing) setup.sh installs it with macOS dialogs.
+export PATH="$HOME/.local/bin:/usr/local/bin:/opt/homebrew/bin:$PATH"
 DIR="${0:A:h}"
+RES="$DIR/../Resources"
 mkdir -p "$HOME/Movies/Cinetic"
-exec "$HOME/.venvs/cinetic/bin/python" "$DIR/../Resources/cinetic_app.py" >>"$HOME/Movies/Cinetic/.app.log" 2>&1
+if ! "$RES/setup.sh" --check >/dev/null 2>&1; then
+  "$RES/setup.sh" || exit 0
+fi
+exec "$HOME/.venvs/cinetic/bin/python" "$RES/cinetic_app.py" >>"$HOME/Movies/Cinetic/.app.log" 2>&1

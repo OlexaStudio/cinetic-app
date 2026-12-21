@@ -23,6 +23,21 @@ Un video richiede circa **1–2 ore** e consuma buona parte dei limiti di Claude
 
 ## 2. Installazione passo per passo
 
+### App pronta (consigliato, senza Terminale)
+
+1. Scarica `Cinetic-<versione>.dmg` dalla pagina [Releases](https://github.com/OlexaStudio/cinetic-app/releases/latest), aprilo e trascina **Cinetic** sulla cartella **Applications** nella stessa finestra.
+2. Apri Cinetic da Applicazioni. macOS dice che **«non è stato possibile verificare»** l’app: è gratuita e non è firmata con un Apple Developer ID a pagamento. È normale; basta consentirla **una volta**:
+   - **macOS 15 Sequoia e successivi:** «Fine» → **Impostazioni di Sistema → Privacy e sicurezza** → scorri fino a «Sicurezza» → **«Apri comunque»** → password o Touch ID → di nuovo **«Apri comunque»**;
+   - **macOS 13–14:** in Applicazioni, Ctrl-clic (o clic destro) su Cinetic → **Apri** → **Apri**.
+
+   Se macOS dice che l’app «è danneggiata», o il pulsante non c’è, esegui una volta nel Terminale `/usr/bin/xattr -dr com.apple.quarantine /Applications/Cinetic.app`.
+3. **Primo avvio.** Cinetic controlla cosa manca e propone di installarlo: Python e pacchetti, Node.js 22, ffmpeg, Claude Code e lo skill cinetic. Tutto va nella tua cartella Inizio (`~/.local`, `~/.venvs/cinetic`, `~/.claude/skills`), senza password di amministratore e senza Terminale: circa 1,5 GB e 10–20 minuti. Per ogni passaggio arriva una notifica; il registro è in `~/Movies/Cinetic/.setup.log`. Ciò che c’è già (ad esempio il tuo Claude Code) non viene reinstallato.
+4. Poi si apre il browser: accedi con un account Claude con un **piano a pagamento** (Pro, Max o superiore), oppure scegli Console se hai una chiave API. Con il piano gratuito Cinetic non funziona.
+
+**Aggiornamento:** scarica il nuovo DMG e trascina Cinetic in Applications sostituendo quello vecchio. **Disinstallazione:** trascina Cinetic nel Cestino; i componenti sono in `~/.venvs/cinetic`, `~/.local/share/cinetic`, `~/.local/bin` e `~/.claude/skills/cinetic*`.
+
+### Dal Terminale (per sviluppatori)
+
 Il tutto richiede 20–40 minuti; sui Mac Intel può volerci di più a causa di ffmpeg (vedi il passo 4). Il Terminale serve solo per l'installazione; dopo, Cinetic è un'app come le altre.
 
 ### Passo 0. Conosci il tuo Mac

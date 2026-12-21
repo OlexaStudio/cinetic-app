@@ -23,6 +23,21 @@ One film takes about **1–2 hours** and uses a lot of your Claude limits. In th
 
 ## 2. Installation — step by step
 
+### Ready-made app (recommended, no Terminal)
+
+1. Download `Cinetic-<version>.dmg` from the [Releases](https://github.com/OlexaStudio/cinetic-app/releases/latest) page, open it and drag **Cinetic** onto the **Applications** folder in the same window.
+2. Open Cinetic from Applications. macOS says it **"could not verify"** the app: it is free and not signed with a paid Apple Developer ID. That's expected; you allow it **once**:
+   - **macOS 15 Sequoia and later:** "Done" → **System Settings → Privacy & Security** → scroll to "Security" → **"Open Anyway"** → password or Touch ID → **"Open Anyway"** again;
+   - **macOS 13–14:** in Applications, Control-click (or right-click) Cinetic → **Open** → **Open**.
+
+   If macOS says the app "is damaged", or there is no button, run `/usr/bin/xattr -dr com.apple.quarantine /Applications/Cinetic.app` once in Terminal.
+3. **First start.** Cinetic checks what is missing and offers to install it: Python and packages, Node.js 22, ffmpeg, Claude Code and the cinetic skill. Everything goes into your home folder (`~/.local`, `~/.venvs/cinetic`, `~/.claude/skills`), with no administrator password and no Terminal: about 1.5 GB and 10–20 minutes. Each step sends a notification; the log is `~/Movies/Cinetic/.setup.log`. Whatever is already there (your Claude Code, say) is not reinstalled.
+4. Then your browser opens: sign in to a Claude account with a **paid plan** (Pro, Max or higher), or choose Console if you have an API key. Cinetic does not work on the free plan.
+
+**Updating:** download the new DMG and drag Cinetic into Applications, replacing the old one. **Uninstalling:** drag Cinetic to the Trash; the components are in `~/.venvs/cinetic`, `~/.local/share/cinetic`, `~/.local/bin` and `~/.claude/skills/cinetic*`.
+
+### Through Terminal (for developers)
+
 Everything together takes 20–40 minutes; Intel Macs may take longer because of ffmpeg (see step 4). You only need the Terminal to install; after that Cinetic is an ordinary app.
 
 ### Step 0. Know your Mac

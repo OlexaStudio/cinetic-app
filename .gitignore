@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 # Written by the app at start-up
 app/Cinetic.app/Contents/Resources/ui/theme.js
+dist/

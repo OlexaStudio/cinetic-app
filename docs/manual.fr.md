@@ -23,6 +23,21 @@ Un film prend environ **1 à 2 heures** et consomme une bonne part de vos quotas
 
 ## 2. Installation pas à pas
 
+### Application prête (recommandé, sans Terminal)
+
+1. Téléchargez `Cinetic-<version>.dmg` sur la page [Releases](https://github.com/OlexaStudio/cinetic-app/releases/latest), ouvrez-le et glissez **Cinetic** sur le dossier **Applications** dans la même fenêtre.
+2. Ouvrez Cinetic depuis Applications. macOS indique qu’il **« n’a pas pu vérifier »** l’app : elle est gratuite et n’est pas signée avec un Apple Developer ID payant. C’est normal ; il suffit de l’autoriser **une fois** :
+   - **macOS 15 Sequoia et plus récent :** « Terminé » → **Réglages Système → Confidentialité et sécurité** → faites défiler jusqu’à « Sécurité » → **« Ouvrir quand même »** → mot de passe ou Touch ID → de nouveau **« Ouvrir quand même »** ;
+   - **macOS 13–14 :** dans Applications, Contrôle-clic (ou clic droit) sur Cinetic → **Ouvrir** → **Ouvrir**.
+
+   Si macOS indique que l’app « est endommagée », ou s’il n’y a pas de bouton, exécutez une fois dans le Terminal `/usr/bin/xattr -dr com.apple.quarantine /Applications/Cinetic.app`.
+3. **Premier lancement.** Cinetic vérifie ce qui manque et propose de l’installer : Python et paquets, Node.js 22, ffmpeg, Claude Code et le skill cinetic. Tout va dans votre dossier personnel (`~/.local`, `~/.venvs/cinetic`, `~/.claude/skills`), sans mot de passe administrateur ni Terminal : environ 1,5 Go et 10 à 20 minutes. Chaque étape envoie une notification ; le journal est dans `~/Movies/Cinetic/.setup.log`. Ce qui est déjà installé (votre Claude Code, par exemple) n’est pas réinstallé.
+4. Ensuite le navigateur s’ouvre : connectez-vous à un compte Claude avec une **offre payante** (Pro, Max ou supérieure), ou choisissez Console si vous avez une clé API. Cinetic ne fonctionne pas avec l’offre gratuite.
+
+**Mise à jour :** téléchargez le nouveau DMG et glissez Cinetic dans Applications en remplaçant l’ancien. **Désinstallation :** glissez Cinetic dans la Corbeille ; les composants sont dans `~/.venvs/cinetic`, `~/.local/share/cinetic`, `~/.local/bin` et `~/.claude/skills/cinetic*`.
+
+### Par le Terminal (pour les développeurs)
+
 L'ensemble prend 20 à 40 minutes ; sur les Mac Intel, cela peut être plus long à cause de ffmpeg (voir l'étape 4). Le Terminal ne sert qu'à l'installation ; ensuite, Cinetic est une application comme les autres.
 
 ### Étape 0. Connaître votre Mac
