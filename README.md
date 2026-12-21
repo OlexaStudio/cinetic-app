@@ -38,7 +38,7 @@ The screenshots and the GIF use made-up films and are generated from the real in
 ## Quick start
 
 ```bash
-git clone https://github.com/StroybatPing/cinetic-app.git ~/cinetic-app
+git clone https://github.com/OlexaStudio/cinetic-app.git ~/cinetic-app
 cd ~/cinetic-app
 ./scripts/install.sh     # skill, Python packages, the app → ~/Applications
 ./scripts/check.sh       # every line should be ✓

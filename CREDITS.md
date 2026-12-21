@@ -68,4 +68,4 @@ The skills installer shows a [Snyk report](https://skills.sh/Leonxlnx/cinetic) f
 
 ## Authorship
 
-The app (backend, interface, installer, tests and manuals) was written by Olexiy ([@StroybatPing](https://github.com/StroybatPing)) with the help of Claude (Anthropic). The icon was drawn in code (`scripts/make_icon.py`).
+The app (backend, interface, installer, tests and manuals) was written by Olexiy ([@OlexaStudio](https://github.com/OlexaStudio)) with the help of Claude (Anthropic). The icon was drawn in code (`scripts/make_icon.py`).

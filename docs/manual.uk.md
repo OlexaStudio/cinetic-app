@@ -107,7 +107,7 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc && source ~/.zshrc
 
 **Варіант А — через git (рекомендовано, так простіше оновлювати):**
 ```bash
-git clone https://github.com/StroybatPing/cinetic-app.git ~/cinetic-app
+git clone https://github.com/OlexaStudio/cinetic-app.git ~/cinetic-app
 ```
 
 **Варіант Б — ZIP-архівом:** на сторінці репозиторію натисни **Code → Download ZIP**, розпакуй архів, перейменуй папку на `cinetic-app` і перемісти її в домашню папку. Потім зніми з неї позначку «завантажено з інтернету»:

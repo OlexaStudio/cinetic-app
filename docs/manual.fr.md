@@ -107,7 +107,7 @@ Vérification détaillée : `claude doctor`.
 
 **Option A — avec git (recommandé, mises à jour plus simples) :**
 ```bash
-git clone https://github.com/StroybatPing/cinetic-app.git ~/cinetic-app
+git clone https://github.com/OlexaStudio/cinetic-app.git ~/cinetic-app
 ```
 
 **Option B — en ZIP :** sur la page du dépôt, cliquez sur **Code → Download ZIP**, décompressez l'archive, renommez le dossier en `cinetic-app` et déplacez-le dans votre dossier personnel. Retirez ensuite la marque « téléchargé depuis Internet » :
